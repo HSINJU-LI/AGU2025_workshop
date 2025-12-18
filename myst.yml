@@ -1,0 +1,15 @@
+# See docs at: https://mystmd.org/guide/frontmatter
+version: 1
+project:
+  id: 5e54a024-2c56-4e68-b3e6-6e28156090ac
+  # title:
+  # description:
+  # keywords: []
+  # authors: []
+  github: https://github.com/HSINJU-LI/AGU2025_workshop
+  # To autogenerate a Table of Contents, run "myst init --write-toc"
+site:
+  template: book-theme
+  # options:
+  #   favicon: favicon.ico
+  #   logo: site_logo.png
